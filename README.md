@@ -5,11 +5,11 @@ An Intelligent Transportation System (ITS) for dynamic traffic flow analysis, ve
 ## Features
 Multi Object Tracking (MOT) & Classification Pipeline: Real-time inference models that detect bounding boxes and maintain unique IDs for vehicles across frames
 
-Spatial-Temporal Density Estimation: Edge-computed algorithms that transform raw pixel data into exact vehicle concentration metrics per unit area
+Spatial Temporal Density Estimation: Edge-computed algorithms that transform raw pixel data into exact vehicle concentration metrics per unit area
 
 Gridlock & Saturation Monitored Thresholds: Automated trigger systems based on velocity degradation and occupancy thresholds to flag immediate congestion events
 
-Multi-Zone Lane Activity Disambiguation: Virtual logic gates (tripwires) and region-of-interest (ROI) masking to analyze lane-specific throughput and violations
+Multi Zone Lane Activity Disambiguation: Virtual logic gates (tripwires) and region-of-interest (ROI) masking to analyze lane-specific throughput and violations
 
 Geospatial Telemetry Visualization Engine: Rendering complex traffic vectors, trajectory paths and volumetric matrices onto an interactive GIS/map interface
 
